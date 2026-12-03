@@ -1,0 +1,4 @@
+,Precision@5,Dimensions
+Color histogram,0.11512605042016806,512
+ResNet-50,0.744327731092437,2048
+EfficientNet-B0,0.7321428571428571,1280
