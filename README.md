@@ -62,3 +62,9 @@ streamlit run app.py
 - Center cropping can cut off the product.
 - Color histograms ignore shape and texture.
 - The dataset is small, so results and speed may not carry over to a real product catalogue.
+
+## 👩‍💻 Author
+**Zekra Mohamed**
+
+💼 [LinkedIn](https://www.linkedin.com/in/zekra-mohamed-02b481335/)
+🐙 [GitHub](https://github.com/zekramohamed140)
